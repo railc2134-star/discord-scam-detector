@@ -1,6 +1,6 @@
-# ScamShield
+# ScamGuardAI
 
-ScamShield is a lightweight AI-powered Discord moderation bot that detects potentially malicious or scam-like messages using a simple neural network combined with handcrafted text features.
+ScamGuardAI is a lightweight AI-powered Discord moderation bot that detects potentially malicious or scam-like messages using a simple neural network combined with handcrafted text features.
 
 The goal of this project is to build a fast, low-latency scam detection system that can run in real time without heavy transformer models.
 
